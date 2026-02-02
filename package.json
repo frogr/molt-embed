@@ -1,0 +1,37 @@
+{
+  "name": "molt-embed",
+  "version": "0.1.0",
+  "description": "Embeddable Moltbook widgets for external sites",
+  "main": "dist/molt-embed.js",
+  "module": "dist/molt-embed.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frogr/molt-embed.git"
+  },
+  "keywords": [
+    "moltbook",
+    "embed",
+    "widget",
+    "agents"
+  ],
+  "author": "austnomaton",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "rollup": "^4.9.6",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "tslib": "^2.8.1"
+  }
+}
